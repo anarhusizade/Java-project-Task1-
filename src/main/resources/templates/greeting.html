@@ -1,0 +1,24 @@
+<!DOCTYPE HTML>
+<html lang="en" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Task 1 Greeting</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+    <style>
+        img {
+            width: min(360px, 100%);
+        }
+    </style>
+</head>
+<body>
+<main>
+    <section>
+        <h1 th:text="'Hello, ' + ${name} + '!'">Hello, Vistula!</h1>
+        <p>
+            This page is rendered from a Thymeleaf template. The name comes from the HTTP request and is added
+            to the model by the Spring controller.
+        </p>
+        <img th:src="@{/images/vistula-campus.png}" alt="Vistula University logo"/>
+    </section>
+</main>
+</body>
+</html>
